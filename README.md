@@ -20,3 +20,9 @@ sora (sky / emptiness) -- minimal, debloated windows vista build turned into a l
 ### special thanks to
 
  fork of glazewm: florensm/glazewm (gplv3)
+ fork of winpty: andfoy/winpty-rs (mit)
+ rio terminal: raphamorim/rio (mit)
+ cuted iso (recomend): https://archive.org/details/vlite_202308
+ helix (tui writer): helix-editor/helix
+ fetcher: Gobidev/pfetch-rs
+ 
